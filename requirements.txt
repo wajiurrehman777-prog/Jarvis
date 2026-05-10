@@ -1,0 +1,11 @@
+requests
+pyttsx3
+sounddevice
+scipy
+SpeechRecognition
+pyautogui
+psutil
+duckduckgo-search
+numpy
+python-dotenv
+openai
